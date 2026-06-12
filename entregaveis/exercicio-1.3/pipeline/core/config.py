@@ -9,8 +9,8 @@ import os
 # Raiz do pacote pipeline/
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# Documentos de origem (3 níveis acima de pipeline/ → raiz do projeto)
-DOCS_DIR = os.path.normpath(os.path.join(BASE_DIR, "..", "..", "..", "contexto", "Prática 1"))
+# Documentos de origem (docs/Anexos/ na raiz do projeto)
+DOCS_DIR = os.path.normpath(os.path.join(BASE_DIR, "..", "..", "..", "docs", "Anexos"))
 
 # Artefatos gerados pelo pipeline
 CHROMA_DIR = os.path.join(BASE_DIR, "data", "chroma_db")

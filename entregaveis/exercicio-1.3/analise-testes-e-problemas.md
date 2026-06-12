@@ -1,6 +1,33 @@
 # Exercício 1.3 — Análise dos Testes e Problemas Identificados
 
-## Resultados dos 5 testes (gabarito: Anexo B)
+## Resultados reais de execução
+
+**Data de execução:** 2026-06-12
+**Modelo de embedding:** `all-MiniLM-L6-v2` (sentence-transformers)
+**Vector store:** ChromaDB (cosine similarity) | **Base:** 37 chunks (5 documentos)
+**Resultado:** 3/5 testes passaram — atende ao critério mínimo (≥ 3/5)
+
+| # | Pergunta | Top-1 recuperado | Similarity | Chunks esperados encontrados | Passou? |
+|---|---------|-----------------|-----------|------------------------------|---------|
+| 1 | "Qual o prazo de devolução?" | `POL-001-SEC08` | 0.633 | POL-001 ✅ | ✅ PASSOU |
+| 2 | "Posso devolver carga perigosa?" | `FAQ-ITEM01` | 0.618 | POL-001 ❌ (FAQ dominou) | ❌ FALHOU |
+| 3 | "Qual o SLA do cliente Gold?" | `SLA-2024-SEC06` | 0.549 | SLA-2024 ✅ | ✅ PASSOU |
+| 4 | "Frete para 600kg para Manaus?" | `PROC-042-v1-SEC02` | 0.474 | PROC-042-v2 ✅ (porém v1 em top-1) | ❌ FALHOU |
+| 5 | "O que acontece com carga danificada?" | `FAQ-ITEM07` | 0.695 | FAQ ✅ | ✅ PASSOU |
+
+> Arquivo com resultados completos: [`test_results.json`](test_results.json)
+
+### Análise das falhas
+
+**Teste 2 — "Posso devolver carga perigosa?"**
+O FAQ dominou o top-3 (FAQ-ITEM01 sim=0.618, FAQ-ITEM04 sim=0.579, FAQ-ITEM07 sim=0.546) e o POL-001 não apareceu. A palavra "devolver" é muito frequente no FAQ, fazendo com que chunks FAQ recebam score de similaridade maior do que o POL-001 que contém a regra de exceção. O embedding semântico de "carga perigosa" não foi suficiente para superar a frequência de "devolver" no FAQ. Isso é o mesmo risco previsto na análise: o assistente responderia usando FAQ como fonte primária — comportamento incorreto.
+
+**Teste 4 — "Frete para 600kg para Manaus?"**
+A v2 foi recuperada (posições 2, 3, 4), mas a v1 ficou em posição 1 (`PROC-042-v1-SEC02`, sim=0.474). O problema de contradição de versões se confirmou exatamente como descrito na análise: sem `deduplicate_by_doc_version`, o LLM receberia v1 como chunk mais influente.
+
+---
+
+## Resultados dos 5 testes (análise prévia — gabarito: Anexo B)
 
 | # | Pergunta | Chunks Esperados | Resultado Esperado | Problema Potencial |
 |---|---------|-----------------|-------------------|-------------------|

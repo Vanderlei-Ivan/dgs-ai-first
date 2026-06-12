@@ -1,0 +1,224 @@
+[
+  {
+    "chunk_id": "POL-001-SEC01",
+    "doc_id": "POL-001",
+    "section": "POL-001 — Política de Devolução de Mercadorias",
+    "authority": "normativo"
+  },
+  {
+    "chunk_id": "POL-001-SEC02",
+    "doc_id": "POL-001",
+    "section": "1. Objetivo",
+    "authority": "normativo"
+  },
+  {
+    "chunk_id": "POL-001-SEC03",
+    "doc_id": "POL-001",
+    "section": "2. Escopo",
+    "authority": "normativo"
+  },
+  {
+    "chunk_id": "POL-001-SEC04",
+    "doc_id": "POL-001",
+    "section": "3.1. Prazo geral",
+    "authority": "normativo"
+  },
+  {
+    "chunk_id": "POL-001-SEC05",
+    "doc_id": "POL-001",
+    "section": "3.2. Exceções ao prazo geral",
+    "authority": "normativo"
+  },
+  {
+    "chunk_id": "POL-001-SEC06",
+    "doc_id": "POL-001",
+    "section": "3.3. Procedimento de devolução",
+    "authority": "normativo"
+  },
+  {
+    "chunk_id": "POL-001-SEC07",
+    "doc_id": "POL-001",
+    "section": "3.4. Devoluções parciais",
+    "authority": "normativo"
+  },
+  {
+    "chunk_id": "POL-001-SEC08",
+    "doc_id": "POL-001",
+    "section": "3.5. Custos de devolução",
+    "authority": "normativo"
+  },
+  {
+    "chunk_id": "PROC-042-v1-SEC01",
+    "doc_id": "PROC-042-v1",
+    "section": "PROC-042 — Procedimento de Cálculo de Frete Especial",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v1-SEC02",
+    "doc_id": "PROC-042-v1",
+    "section": "1. Objetivo",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v1-SEC03",
+    "doc_id": "PROC-042-v1",
+    "section": "2. Fórmula de cálculo",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v1-SEC04",
+    "doc_id": "PROC-042-v1",
+    "section": "2.1. Multiplicadores regionais",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v1-SEC05",
+    "doc_id": "PROC-042-v1",
+    "section": "3. Prazo de entrega para frete especial",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v1-SEC06",
+    "doc_id": "PROC-042-v1",
+    "section": "4. Condições especiais",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v2-SEC01",
+    "doc_id": "PROC-042-v2",
+    "section": "PROC-042-v2 — Procedimento de Cálculo de Frete Especial (Revisado)",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v2-SEC02",
+    "doc_id": "PROC-042-v2",
+    "section": "1. Objetivo",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v2-SEC03",
+    "doc_id": "PROC-042-v2",
+    "section": "2. Fórmula de cálculo",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v2-SEC04",
+    "doc_id": "PROC-042-v2",
+    "section": "2.1. Multiplicadores regionais (atualizados em novembro/2023)",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v2-SEC05",
+    "doc_id": "PROC-042-v2",
+    "section": "3. Prazo de entrega para frete especial",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v2-SEC06",
+    "doc_id": "PROC-042-v2",
+    "section": "4. Condições especiais",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "PROC-042-v2-SEC07",
+    "doc_id": "PROC-042-v2",
+    "section": "5. Disposições transitórias",
+    "authority": "procedimento"
+  },
+  {
+    "chunk_id": "SLA-2024-SEC01",
+    "doc_id": "SLA-2024",
+    "section": "SLA-2024 — Tabela de SLA por Tipo de Cliente",
+    "authority": "contratual"
+  },
+  {
+    "chunk_id": "SLA-2024-SEC02",
+    "doc_id": "SLA-2024",
+    "section": "1. Classificação de clientes",
+    "authority": "contratual"
+  },
+  {
+    "chunk_id": "SLA-2024-SEC03",
+    "doc_id": "SLA-2024",
+    "section": "2. Tabela de SLAs",
+    "authority": "contratual"
+  },
+  {
+    "chunk_id": "SLA-2024-SEC04",
+    "doc_id": "SLA-2024",
+    "section": "3. Definição de incidente crítico",
+    "authority": "contratual"
+  },
+  {
+    "chunk_id": "SLA-2024-SEC05",
+    "doc_id": "SLA-2024",
+    "section": "4. Penalidades por descumprimento",
+    "authority": "contratual"
+  },
+  {
+    "chunk_id": "SLA-2024-SEC06",
+    "doc_id": "SLA-2024",
+    "section": "5. Medição e reportes",
+    "authority": "contratual"
+  },
+  {
+    "chunk_id": "FAQ-ITEM00",
+    "doc_id": "FAQ",
+    "section": "Item 0",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM01",
+    "doc_id": "FAQ",
+    "section": "Item 3 — \"Cliente perguntou se pode devolver carga perigosa. O que respondo?\"",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM02",
+    "doc_id": "FAQ",
+    "section": "Item 8 — \"Como funciona o frete especial?\"",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM03",
+    "doc_id": "FAQ",
+    "section": "Item 15 — \"Cliente diz que é Platinum. Existe esse tier?\"",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM04",
+    "doc_id": "FAQ",
+    "section": "Item 22 — \"Cliente quer saber sobre seguro de carga. O que falar?\"",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM05",
+    "doc_id": "FAQ",
+    "section": "Item 27 — \"O tracking mostra 'em trânsito' há 5 dias. O que faço?\"",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM06",
+    "doc_id": "FAQ",
+    "section": "Item 32 — \"Pode enviar carga perigosa com frete expresso?\"",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM07",
+    "doc_id": "FAQ",
+    "section": "Item 38 — \"Cliente quer saber a política para carga que chegou danificada.\"",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM08",
+    "doc_id": "FAQ",
+    "section": "Item 41 — \"Qual a diferença entre SLA de resposta e SLA de resolução?\"",
+    "authority": "informal"
+  },
+  {
+    "chunk_id": "FAQ-ITEM09",
+    "doc_id": "FAQ",
+    "section": "Item 45 — \"O cliente quer desconto no frete. Posso dar?\"",
+    "authority": "informal"
+  }
+]

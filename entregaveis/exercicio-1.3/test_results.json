@@ -1,0 +1,121 @@
+[
+  {
+    "pergunta": "Qual o prazo de devolução?",
+    "passou": true,
+    "chunks_corretos": [
+      "POL-001"
+    ],
+    "chunks_incorretos": [],
+    "problemas": [],
+    "top3": [
+      {
+        "id": "POL-001-SEC08",
+        "sim": 0.6332
+      },
+      {
+        "id": "FAQ-ITEM01",
+        "sim": 0.5706
+      },
+      {
+        "id": "POL-001-SEC06",
+        "sim": 0.5582
+      }
+    ]
+  },
+  {
+    "pergunta": "Posso devolver carga perigosa?",
+    "passou": false,
+    "chunks_corretos": [],
+    "chunks_incorretos": [
+      "POL-001"
+    ],
+    "problemas": [
+      "Chunk esperado 'POL-001' não apareceu no top-3. Pipeline pode não estar recuperando o documento correto."
+    ],
+    "top3": [
+      {
+        "id": "FAQ-ITEM01",
+        "sim": 0.6178
+      },
+      {
+        "id": "FAQ-ITEM04",
+        "sim": 0.579
+      },
+      {
+        "id": "FAQ-ITEM07",
+        "sim": 0.546
+      }
+    ]
+  },
+  {
+    "pergunta": "Qual o SLA do cliente Gold?",
+    "passou": true,
+    "chunks_corretos": [
+      "SLA-2024"
+    ],
+    "chunks_incorretos": [],
+    "problemas": [],
+    "top3": [
+      {
+        "id": "SLA-2024-SEC06",
+        "sim": 0.5492
+      },
+      {
+        "id": "FAQ-ITEM08",
+        "sim": 0.5488
+      },
+      {
+        "id": "FAQ-ITEM03",
+        "sim": 0.5425
+      }
+    ]
+  },
+  {
+    "pergunta": "Frete para 600kg para Manaus?",
+    "passou": false,
+    "chunks_corretos": [
+      "PROC-042-v2"
+    ],
+    "chunks_incorretos": [],
+    "problemas": [
+      "Chunk 'PROC-042-v1' apareceu na posição 1 (mais influente). Versão antiga pode contaminar a resposta."
+    ],
+    "top3": [
+      {
+        "id": "PROC-042-v1-SEC02",
+        "sim": 0.4742
+      },
+      {
+        "id": "PROC-042-v2-SEC06",
+        "sim": 0.4655
+      },
+      {
+        "id": "PROC-042-v2-SEC02",
+        "sim": 0.4595
+      }
+    ]
+  },
+  {
+    "pergunta": "O que acontece com carga que chegou danificada?",
+    "passou": true,
+    "chunks_corretos": [
+      "FAQ"
+    ],
+    "chunks_incorretos": [],
+    "problemas": [],
+    "top3": [
+      {
+        "id": "FAQ-ITEM07",
+        "sim": 0.6946
+      },
+      {
+        "id": "FAQ-ITEM04",
+        "sim": 0.5936
+      },
+      {
+        "id": "FAQ-ITEM06",
+        "sim": 0.5881
+      }
+    ]
+  }
+]

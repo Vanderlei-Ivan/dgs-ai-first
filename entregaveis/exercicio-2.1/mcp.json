@@ -1,0 +1,55 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    "azure-ai-search": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./tools/mcp-servers/azure-ai-search/index.js"],
+      "env": {
+        "AZURE_SEARCH_ENDPOINT": "${AZURE_SEARCH_ENDPOINT}",
+        "AZURE_SEARCH_QUERY_KEY": "${AZURE_SEARCH_QUERY_KEY}",
+        "AZURE_SEARCH_INDEX_NAME": "novatech-docs-dev"
+      }
+    },
+    "azure-openai": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./tools/mcp-servers/azure-openai/index.js"],
+      "env": {
+        "AZURE_OPENAI_ENDPOINT": "${AZURE_OPENAI_ENDPOINT}",
+        "AZURE_OPENAI_API_KEY": "${AZURE_OPENAI_API_KEY}",
+        "AZURE_OPENAI_API_VERSION": "2024-02-01",
+        "AZURE_OPENAI_DEPLOYMENT_CHAT": "gpt-4o-novatech-dev",
+        "AZURE_OPENAI_DEPLOYMENT_EMBEDDINGS": "text-embedding-ada-002-novatech-dev"
+      }
+    },
+    "azure-devops": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-azure-devops"],
+      "env": {
+        "AZURE_DEVOPS_ORG_URL": "https://dev.azure.com/db1global",
+        "AZURE_DEVOPS_PROJECT": "NovaTech-Assistant",
+        "AZURE_DEVOPS_PAT": "${AZURE_DEVOPS_PAT}"
+      }
+    },
+    "confluence": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-confluence"],
+      "env": {
+        "CONFLUENCE_URL": "${CONFLUENCE_URL}",
+        "CONFLUENCE_API_TOKEN": "${CONFLUENCE_API_TOKEN}",
+        "CONFLUENCE_USER_EMAIL": "${CONFLUENCE_USER_EMAIL}",
+        "CONFLUENCE_SPACE_KEY": "NT-DOCS"
+      }
+    }
+  }
+}
